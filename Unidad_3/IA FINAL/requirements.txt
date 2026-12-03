@@ -1,0 +1,11 @@
+# torch y torchvision se instalan ANTES con el comando de la guía (versión CUDA)
+streamlit>=1.45
+transformers>=4.46,<5
+sentencepiece
+sacremoses
+protobuf
+scipy
+numpy
+opencv-python
+pillow
+imageio-ffmpeg
